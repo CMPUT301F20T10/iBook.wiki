@@ -203,7 +203,7 @@ As an owner or borrower, I want to view any attached photograph for a book.
 ## User Profile
 ## US 02.01.01
 
-| UseCaseName | Create user profile |
+| UseCaseName | CreateProfile |
 | --- | --- |
 | Participating Actors |Owner, Borrower |
 | Goals |User creates a user profile with a unique username and their contact info |
@@ -215,7 +215,7 @@ As an owner or borrower, I want to view any attached photograph for a book.
 
 ## US 02.02.01
 
-| UseCaseName | Edit contact info. |
+| UseCaseName | EditContactInfo |
 | --- | --- |
 | Participating Actors |Owner, Borrower |
 | Goals |Edit contact info. in profile|
@@ -227,7 +227,7 @@ As an owner or borrower, I want to view any attached photograph for a book.
 
 ## US 02.03.01
 
-| UseCaseName | Show profile of a user |
+| UseCaseName | ShowUserProfile |
 | --- | --- |
 | Participating Actors |Owner, Borrower |
 | Goals | Retrieve and show the profile of a presented username |
