@@ -200,8 +200,8 @@ As an owner or borrower, I want to view any attached photograph for a book.
 | Rationale | User might want to view the picture of the book |
 | Story Point | 1 |
 
-
-## US 02.01.01
+## User Profile
+## US 02.01.01 
 
 | UseCaseName | Create user profile |
 | --- | --- |
