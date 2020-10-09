@@ -201,7 +201,7 @@ As an owner or borrower, I want to view any attached photograph for a book.
 | Story Point | 1 |
 
 ## User Profile
-## US 02.01.01 
+## US 02.01.01
 
 | UseCaseName | Create user profile |
 | --- | --- |
@@ -211,3 +211,28 @@ As an owner or borrower, I want to view any attached photograph for a book.
 | Exceptions |1. System displays an error because username is already in use |
 | Rationale |Every user needs to register and create a profile |
 | Story Point |2 |
+| Risk Level |Medium |
+
+## US 02.02.01
+
+| UseCaseName | Edit contact info. |
+| --- | --- |
+| Participating Actors |Owner, Borrower |
+| Goals |Edit contact info. in profile|
+| Trigger|User will click on the edit button on there profile page |
+| Exceptions | |
+| Rationale |User wants to be able to update contact information if needed |
+| Story Point |3 |
+| Risk Level |Low |
+
+## US 02.03.01
+
+| UseCaseName | Show profile of a user |
+| --- | --- |
+| Participating Actors |Owner, Borrower |
+| Goals | Retrieve and show the profile of a presented username |
+| Trigger|User clicks on a username after searching them up on home screen |
+| Exceptions |1. System displays an error because user does not exist |
+| Rationale |User wants to be able to find another user and view their contact information |
+| Story Point |1 |
+| Risk Level |Low |
