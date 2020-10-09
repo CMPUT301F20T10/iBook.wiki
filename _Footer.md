@@ -1,52 +1,204 @@
 # Product Backlog
-## US 01.01.01
 
-| UseCaseName | Add books to the book list |
+## Books
+
+## US 01.01.01
+As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).
+
+| UseCaseName | AddMyBook |
 | --- | --- |
 | Participating Actors | Owner |
 | Goals | Users/Owners list down the books they wish to lend |
 | Trigger| Owner clicks on the add floating action button and it creates a fragment/activity for adding the book info |
 | Exceptions | 1. Same ISBN already listed elsewhere |
 | Rationale | Owners are allowed to lend books |
-| Story Point | 3 |
+| Story Point | 2 |
 | Risk Level | Low |
 
 ## US 01.02.01
+As an owner, I want the book description by scanning it off the book (at least the ISBN).
 
-| UseCaseName | View book description by scanning the book |
+| UseCaseName | AddMyBookDescription |
 | --- | --- |
 | Participating Actors | Owner |
-| Goals | Owner wants to view book description via scan of the book |
-| Trigger| Owner clicks on the camera icon(button) to scan the book and get its description details |
+| Goals | Owner wants to auto fill book description(atleast ISBN) text fields via scan of the book|
+| Trigger| Owner clicks on the camera icon(button) to scan the book and get its description details which then he can add |
 | Exceptions | 1. Invalid Scan |
-| Rationale | Owners want a fast and convenient way to be view its book description |
-| Story Point | 5? |
+| Rationale | Owners want a fast and convenient way to auto-fill the book description and ISBN |
+| Story Point | 3 |
 | Risk Level | High |
 
 ## US 01.03.01
+As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed.
 
-| UseCaseName | Book status (requested or borrowed or accepted) |
+| UseCaseName | ViewBookStatus |
 | --- | --- |
 | Participating Actors | Owner/Borrower |
 | Goals | See the book status on every book listing |
 | Trigger| Make it a required field while adding books and updating this field when any updates happen on the book |
 | Exceptions | 1. Conflicting status |
 | Rationale | Owners want to know at a glance if the book is available for grabs or not  |
-| Story Point | 4 |
+| Story Point | 2 |
 | Risk Level | Medium |
 
-US 01.04.01
+## US 01.04.01
+As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.
 
-| UseCaseName | View a list of book listed |
+| UseCaseName | ViewMyListedBook |
 | --- | --- |
 | Participating Actors | Owner |
 | Goals | The owner will be able to see the list of the books he/she listed including description, status, current borrower |
-| Trigger| Click on booklist option on the bottom appbar which also has a toggle button for viewing the book the user owns and the ones it borrowed |
-| Exceptions | 1. Conflicting status |
-| Rationale | Owners want to know at a glance if the book is available for grabs or not  |
-| Story Point | 4 |
-| Risk Level | Medium |
+| Trigger| Click on booklist option on the bottom appbar which will lead to an actitivity containing a toggle button for viewing the book the user owns or the ones it borrowed |
+| Exceptions |  |
+| Rationale | Owners wants an organized way to see what books it has listed: description & status  |
+| Story Point | 2 |
+| Risk Level | low |
 
+## US 01.05.01
+As an owner, I want to view a list of all my books, filtered by status.
+
+| UseCaseName | ViewMyListedBooksByFilter |
+| --- | --- |
+| Participating Actors | Owner |
+| Goals | Show a list of books listed filtered by it status|
+| Trigger| The owner clicks on a dropdown list and selects what status it wants the book list to be filtered by |
+| Exceptions | 1. Show empty list if the status selected doesn't apply to any books in his/her list |
+| Rationale | Owners wants to group books that fall under the same status and view it as a list |
+| Story Point | 1 |
+| Risk Level | low |
+
+## US 01.06.01
+As an owner, I want to view and edit a book description in my books.
+
+| UseCaseName | View&EditMyBook |
+| --- | --- |
+| Participating Actors | Owner |
+| Goals | The owner edits the book description in his/her book list |
+| Trigger| The owner clicks on the book in the list to view and edit the book description |
+| Exceptions | None |
+| Rationale | Owners wants to view and be able to make changes to the book description |
+| Story Point | 1 |
+| Risk Level | low |
+
+## US 01.07.01
+As an owner, I want to delete a book in my books.
+
+| UseCaseName | DeleteMyBook |
+| --- | --- |
+| Participating Actors | Owner |
+| Goals | The owner deletes a book in his/her book list |
+| Trigger| The owner does a long click on the book that he/she wants to delete to pop up a dialog for confirmation of the deletion |
+| Exceptions | 1. Cannot be deleted if the book's status is borrowed (? verify this with other members) |
+| Rationale | Owners wants to be able to delete books in his/her book list |
+| Story Point | 1 |
+| Risk Level | low |
+
+## Borrowing
+
+## US 06.01.01
+As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
+
+| UseCaseName | HandOverMyBook |
+| --- | --- |
+| Participating Actors | Owner |
+| Goals | The owner can hand over a book to be borrowed and mark it down as borrowed |
+| Trigger| The owner clicks on accept request and that opens a camera which then the user uses to scan the book which automatically gets marked as borrowed(status) on successful scan --> _**Tell the team about this design idea**_|
+| Exceptions | 1. Invalid scan, try again |
+| Rationale | Owners wants to hand over a book in a easy and convenient way |
+| Story Point | 3 |
+| Risk Level | High |
+
+## US 06.02.01
+As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.
+
+| UseCaseName | ConfirmBookBorrowed |
+| --- | --- |
+| Participating Actors | Borrower |
+| Goals | The borrower confirms that he/she has successfully borrowed the book |
+| Trigger| On an accepted book request, the borrower will click confirmation button that will generate a camera which then the borrower can use to scan and confirm it as borrowed --> _**Tell the team about this design idea**_|
+| Exceptions | 1. Invalid scan, try again |
+| Rationale | Borrower wants a convenient way to make a confirmation upon receiving the book |
+| Story Point | 3 |
+| Risk Level | High |
+
+## US 06.03.01
+As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. 
+
+| UseCaseName | BorrowedBookList |
+| --- | --- |
+| Participating Actors | Borrower |
+| Goals | The Borrower will be able to see the list of the books he/she borrowed including description & owner username |
+| Trigger | Click on booklist option on the bottom appbar which will lead to an actitivity containing a toggle button for viewing the book the user owns or the ones it borrowed |
+| Exceptions |  |
+| Rationale | Borrower wants an organized way to see what books it has borrowed: description & owner username  |
+| Story Point | 2 |
+| Risk Level | low |
+
+## Returning
+
+## US 07.01.01
+As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
+
+| UseCaseName | ReturnABook|
+| --- | --- |
+| Participating Actors | Borrower |
+| Goals | The Borrower returns a book to be borrowed and update status as available |
+| Trigger| The borrower clicks on return book button and that opens a camera which then the user uses to scan the book which automatically gets marked as available(status) on successful scan --> _**Tell the team about this design idea**_|
+| Exceptions | 1. Invalid scan, try again |
+| Rationale | Borrowers wants to return a book in a easy and convenient way |
+| Story Point | 3 |
+| Risk Level | High |
+
+## US 07.02.01
+As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
+
+| UseCaseName | ConfirmAReturnedBook |
+| --- | --- |
+| Participating Actors | Owner |
+| Goals | The owner confirms a book has been returned |
+| Trigger| After a book is returned, the owner will click confirmation button that will generate a camera which then the owner can use to scan and confirm it as returned --> _**Tell the team about this design idea**_|
+| Exceptions | 1. Invalid scan, try again |
+| Rationale |Owners wants to confirm a book as returned in a easy and convenient way |
+| Story Point | 3 |
+| Risk Level | High |
+
+## Photographs
+
+## US 08.01.01
+As an owner, I want to optionally attach a photograph to a book of mine.
+
+| UseCaseName | AttachBookPicture(optional) |
+| --- | --- |
+| Participating Actors | Owner |
+| Goals | Owner adds a picture of its book |
+| Trigger| Owner click the add image icon to upload/take a picture while filling up the details of the book to be added |
+| Exceptions | 1. Too large size picture or improper format |
+| Rationale | Owner might want to add a picture of its book |
+| Story Point | 2 |
+
+## US 08.02.01
+As an owner, I want to delete any attached photograph for a book of mine.
+
+| UseCaseName | DeleteBookPicture |
+| --- | --- |
+| Participating Actors | Owner |
+| Goals | Owner deletes a attached picture of its book |
+| Trigger| Owner click the delete/remove image button to delete it |
+| Exceptions |  |
+| Rationale | Owner might want to delete a picture of its book |
+| Story Point | 1 |
+
+## US 08.03.01
+As an owner or borrower, I want to view any attached photograph for a book.
+
+| UseCaseName | ViewBookPicture |
+| --- | --- |
+| Participating Actors | Owner, Borrower |
+| Goals | User views a attached picture of a book |
+| Trigger| User click on the picture of a book to view the picture |
+| Exceptions |  |
+| Rationale | User might want to view the picture of the book |
+| Story Point | 1 |
 
 
 ## US 02.01.01
