@@ -236,3 +236,52 @@ As an owner or borrower, I want to view any attached photograph for a book.
 | Rationale |User wants to be able to find another user and view their contact information |
 | Story Point |1 |
 | Risk Level |Low |
+
+## Requesting
+## US 04.01.01
+
+| UseCaseName |RequestBook  |
+| --- | --- |
+| Participating Actors |Borrower |
+| Goals |Request a book that is not currently accepted or borrowed |
+| Trigger|When the user clicks on the book, it takes you to the description of it and there is a request button there. |
+| Exceptions |System displays an error because book is not available (either accepted or borrowed)|
+| Rationale |Owner wants to be able to request an available book |
+| Story Point |2 |
+| Risk Level |Low |
+
+## US 04.02.01
+
+| UseCaseName | ViewRequestedBooks |
+| --- | --- |
+| Participating Actors |Borrower |
+| Goals |View a list of books requested, each book with its description, owner username, and status |
+| Trigger|On book list screen, click requested book tab. |
+| Exceptions | |
+| Rationale |Borrower has one place to see all the books they want and are waiting on being accepted. |
+| Story Point |2 |
+| Risk Level |Low |
+
+## US 04.03.01
+
+| UseCaseName |RequestNotification  |
+| --- | --- |
+| Participating Actors |Owner |
+| Goals |Owner gets notified of a request  |
+| Trigger|Screen notification |
+| Exceptions | |
+| Rationale |Owner will immediately know when a book they own is requested. They don't have to keep checking the app to find out. |
+| Story Point |1 |
+| Risk Level |Low |
+
+## US 04.04.01
+
+| UseCaseName | ViewBookRequests |
+| --- | --- |
+| Participating Actors |Owner |
+| Goals |View all the requests on one book  |
+| Trigger|Owner clicks on a book they own. |
+| Exceptions | |
+| Rationale |Owner can view requests on a book in a single list so they can pick which one to accept or decline. |
+| Story Point |2 |
+| Risk Level |Low |
