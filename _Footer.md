@@ -285,3 +285,77 @@ As an owner or borrower, I want to view any attached photograph for a book.
 | Rationale |Owner can view requests on a book in a single list so they can pick which one to accept or decline. |
 | Story Point |2 |
 | Risk Level |Low |
+
+## Accepting
+## US 05.01.01
+
+| UseCaseName |AcceptRequest  |
+| --- | --- |
+| Participating Actors |Owner |
+| Goals | Accept a request on a book |
+| Trigger|Owner sees list of all requests on the book and clicks accept button on one of the requests |
+| Exceptions | |
+| Rationale |Owner can accept a request on a book |
+| Story Point |1 |
+| Risk Level |Low |
+
+## US 05.02.01
+
+| UseCaseName |DeclineRequest  |
+| --- | --- |
+| Participating Actors |Owner |
+| Goals |Decline a request on a book  |
+| Trigger|Owner sees list of all requests on the book and clicks decline button on the request |
+| Exceptions | |
+| Rationale |Owner can decline a request |
+| Story Point |1 |
+| Risk Level |Low |
+
+## US 05.03.01
+
+| UseCaseName |AcceptedRequestNotification  |
+| --- | --- |
+| Participating Actors |Borrower |
+| Goals |Borrower is notified of an accepted request  |
+| Trigger|Screen notification |
+| Exceptions | |
+| Rationale |Borrower can immediately find out when their request has been accepted and doesn't have to keep checking app. |
+| Story Point |1 |
+| Risk Level |Medium |
+
+## US 05.04.01
+
+| UseCaseName |ViewAcceptedBooks  |
+| --- | --- |
+| Participating Actors |Borrower |
+| Goals |View the list of books requested that are accepted, each book with its description, and owner username  |
+| Trigger|On the home screen, click the requested tab then on filter click 'accepted'. |
+| Exceptions | |
+| Rationale |Borrower has quick access to see all books they want that have been accepted. |
+| Story Point |2 |
+| Risk Level |Low |
+
+## Location
+## US 09.01.01
+
+| UseCaseName | GiveGeolocation |
+| --- | --- |
+| Participating Actors |Owner |
+| Goals |Specify a geo location on a map of where to receive a book when accepted a request on a book |
+| Trigger| |
+| Exceptions | |
+| Rationale |Owner can quickly send the specific location of where to pick up book |
+| Story Point |2 |
+| Risk Level |3|
+
+## US 09.02.01
+
+| UseCaseName | ViewGeolocation |
+| --- | --- |
+| Participating Actors |Borrower |
+| Goals |View the geo location of where to receive a book |
+| Trigger| |
+| Exceptions | |
+| Rationale |Borrower can quickly view where the pickup location is and see how far to go. |
+| Story Point |2 |
+| Risk Level |3 |
