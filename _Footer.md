@@ -93,6 +93,179 @@ As an owner, I want to delete a book in my books.
 | Story Point | 1 |
 | Risk Level | low |
 
+## User Profile
+## US 02.01.01
+As an owner or borrower, I want a profile with a unique username and my contact information.
+
+| UseCaseName | CreateProfile |
+| --- | --- |
+| Participating Actors |Owner, Borrower |
+| Goals |User creates a user profile with a unique username and their contact info |
+| Trigger|User will click on the register button on the login screen |
+| Exceptions |1. System displays an error because username is already in use |
+| Rationale |Every user needs to register and create a profile |
+| Story Point |2 |
+| Risk Level |Medium |
+
+## US 02.02.01
+As an owner or borrower, I want to edit the contact information in my profile.
+
+| UseCaseName | EditContactInfo |
+| --- | --- |
+| Participating Actors |Owner, Borrower |
+| Goals |Edit contact info. in profile|
+| Trigger|User will click on the edit button on there profile page |
+| Exceptions | |
+| Rationale |User wants to be able to update contact information if needed |
+| Story Point |3 |
+| Risk Level |Low |
+
+## US 02.03.01
+As an owner or borrower, I want to retrieve and show the profile of a presented username.
+
+| UseCaseName | ShowUserProfile |
+| --- | --- |
+| Participating Actors |Owner, Borrower |
+| Goals | Retrieve and show the profile of a presented username |
+| Trigger|User clicks on a username after searching them up on home screen |
+| Exceptions |1. System displays an error because user does not exist |
+| Rationale |User wants to be able to find another user and view their contact information |
+| Story Point |1 |
+| Risk Level |Low |
+
+## Searching
+## US 03.01.01
+As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword.
+
+| UseCaseName |SearchBooks  |
+| --- | --- |
+| Participating Actors |Borrower |
+| Goals |Search all books that are not currently accepted or borrowed using a keyword |
+| Trigger|When the user clicks on the search button, it takes you to a search page where you can see a list of books matching the keyword |
+| Exceptions |System displays an error if there are no books or search with keyword failed |
+| Rationale |Borrower wants to be able to search for available books |
+| Story Point |1 |
+| Risk Level |Low |
+
+## US 03.02.01
+As a borrower, I want search results to show each book with its description, owner username, and status.
+
+| UseCaseName | ViewSearchedBooks |
+| --- | --- |
+| Participating Actors |Borrower |
+| Goals |View a list of searched books, each book with its description, owner username, and status |
+| Trigger|When search button is pressed a query is sent to the database and it returns with a list of books |
+| Exceptions | No books are available to display |
+| Rationale |Borrower wants to see a list of books with searched keyword |
+| Story Point |2 |
+| Risk Level |Low |
+
+## Requesting
+## US 04.01.01
+As a borrower, I want to request a book that is not currently accepted or borrowed.
+
+| UseCaseName |RequestBook  |
+| --- | --- |
+| Participating Actors |Borrower |
+| Goals |Request a book that is not currently accepted or borrowed |
+| Trigger|When the user clicks on the book, it takes you to the description of it and there is a request button there. |
+| Exceptions |System displays an error because book is not available (either accepted or borrowed)|
+| Rationale |Owner wants to be able to request an available book |
+| Story Point |2 |
+| Risk Level |Low |
+
+## US 04.02.01
+As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status.
+
+| UseCaseName | ViewRequestedBooks |
+| --- | --- |
+| Participating Actors |Borrower |
+| Goals |View a list of books requested, each book with its description, owner username, and status |
+| Trigger|On book list screen, click requested book tab. |
+| Exceptions | |
+| Rationale |Borrower has one place to see all the books they want and are waiting on being accepted. |
+| Story Point |2 |
+| Risk Level |Low |
+
+## US 04.03.01
+As an owner, I want to be notified of a request.
+
+| UseCaseName |RequestNotification  |
+| --- | --- |
+| Participating Actors |Owner |
+| Goals |Owner gets notified of a request  |
+| Trigger|Screen notification |
+| Exceptions | |
+| Rationale |Owner will immediately know when a book they own is requested. They don't have to keep checking the app to find out. |
+| Story Point |1 |
+| Risk Level |Low |
+
+## US 04.04.01
+As an owner, I want to view all the requests on one of my books.
+
+| UseCaseName | ViewBookRequests |
+| --- | --- |
+| Participating Actors |Owner |
+| Goals |View all the requests on one book  |
+| Trigger|Owner clicks on a book they own. |
+| Exceptions | |
+| Rationale |Owner can view requests on a book in a single list so they can pick which one to accept or decline. |
+| Story Point |2 |
+| Risk Level |Low |
+
+## Accepting
+## US 05.01.01
+As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.)
+
+| UseCaseName |AcceptRequest  |
+| --- | --- |
+| Participating Actors |Owner |
+| Goals | Accept a request on a book |
+| Trigger|Owner sees list of all requests on the book and clicks accept button on one of the requests |
+| Exceptions | |
+| Rationale |Owner can accept a request on a book |
+| Story Point |1 |
+| Risk Level |Low |
+
+## US 05.02.01
+As an owner, I want to decline a request on one of my books.
+
+| UseCaseName |DeclineRequest  |
+| --- | --- |
+| Participating Actors |Owner |
+| Goals |Decline a request on a book  |
+| Trigger|Owner sees list of all requests on the book and clicks decline button on the request |
+| Exceptions | |
+| Rationale |Owner can decline a request |
+| Story Point |1 |
+| Risk Level |Low |
+
+## US 05.03.01
+As a borrower, I want to be notified of an accepted request.
+
+| UseCaseName |AcceptedRequestNotification  |
+| --- | --- |
+| Participating Actors |Borrower |
+| Goals |Borrower is notified of an accepted request  |
+| Trigger|Screen notification |
+| Exceptions | |
+| Rationale |Borrower can immediately find out when their request has been accepted and doesn't have to keep checking app. |
+| Story Point |1 |
+| Risk Level |Medium |
+
+## US 05.04.01
+As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.
+
+| UseCaseName |ViewAcceptedBooks  |
+| --- | --- |
+| Participating Actors |Borrower |
+| Goals |View the list of books requested that are accepted, each book with its description, and owner username  |
+| Trigger|On the home screen, click the requested tab then on filter click 'accepted'. |
+| Exceptions | |
+| Rationale |Borrower has quick access to see all books they want that have been accepted. |
+| Story Point |2 |
+| Risk Level |Low |
+
 ## Borrowing
 
 ## US 06.01.01
@@ -200,143 +373,9 @@ As an owner or borrower, I want to view any attached photograph for a book.
 | Rationale | User might want to view the picture of the book |
 | Story Point | 1 |
 
-## User Profile
-## US 02.01.01
-
-| UseCaseName | CreateProfile |
-| --- | --- |
-| Participating Actors |Owner, Borrower |
-| Goals |User creates a user profile with a unique username and their contact info |
-| Trigger|User will click on the register button on the login screen |
-| Exceptions |1. System displays an error because username is already in use |
-| Rationale |Every user needs to register and create a profile |
-| Story Point |2 |
-| Risk Level |Medium |
-
-## US 02.02.01
-
-| UseCaseName | EditContactInfo |
-| --- | --- |
-| Participating Actors |Owner, Borrower |
-| Goals |Edit contact info. in profile|
-| Trigger|User will click on the edit button on there profile page |
-| Exceptions | |
-| Rationale |User wants to be able to update contact information if needed |
-| Story Point |3 |
-| Risk Level |Low |
-
-## US 02.03.01
-
-| UseCaseName | ShowUserProfile |
-| --- | --- |
-| Participating Actors |Owner, Borrower |
-| Goals | Retrieve and show the profile of a presented username |
-| Trigger|User clicks on a username after searching them up on home screen |
-| Exceptions |1. System displays an error because user does not exist |
-| Rationale |User wants to be able to find another user and view their contact information |
-| Story Point |1 |
-| Risk Level |Low |
-
-## Requesting
-## US 04.01.01
-
-| UseCaseName |RequestBook  |
-| --- | --- |
-| Participating Actors |Borrower |
-| Goals |Request a book that is not currently accepted or borrowed |
-| Trigger|When the user clicks on the book, it takes you to the description of it and there is a request button there. |
-| Exceptions |System displays an error because book is not available (either accepted or borrowed)|
-| Rationale |Owner wants to be able to request an available book |
-| Story Point |2 |
-| Risk Level |Low |
-
-## US 04.02.01
-
-| UseCaseName | ViewRequestedBooks |
-| --- | --- |
-| Participating Actors |Borrower |
-| Goals |View a list of books requested, each book with its description, owner username, and status |
-| Trigger|On book list screen, click requested book tab. |
-| Exceptions | |
-| Rationale |Borrower has one place to see all the books they want and are waiting on being accepted. |
-| Story Point |2 |
-| Risk Level |Low |
-
-## US 04.03.01
-
-| UseCaseName |RequestNotification  |
-| --- | --- |
-| Participating Actors |Owner |
-| Goals |Owner gets notified of a request  |
-| Trigger|Screen notification |
-| Exceptions | |
-| Rationale |Owner will immediately know when a book they own is requested. They don't have to keep checking the app to find out. |
-| Story Point |1 |
-| Risk Level |Low |
-
-## US 04.04.01
-
-| UseCaseName | ViewBookRequests |
-| --- | --- |
-| Participating Actors |Owner |
-| Goals |View all the requests on one book  |
-| Trigger|Owner clicks on a book they own. |
-| Exceptions | |
-| Rationale |Owner can view requests on a book in a single list so they can pick which one to accept or decline. |
-| Story Point |2 |
-| Risk Level |Low |
-
-## Accepting
-## US 05.01.01
-
-| UseCaseName |AcceptRequest  |
-| --- | --- |
-| Participating Actors |Owner |
-| Goals | Accept a request on a book |
-| Trigger|Owner sees list of all requests on the book and clicks accept button on one of the requests |
-| Exceptions | |
-| Rationale |Owner can accept a request on a book |
-| Story Point |1 |
-| Risk Level |Low |
-
-## US 05.02.01
-
-| UseCaseName |DeclineRequest  |
-| --- | --- |
-| Participating Actors |Owner |
-| Goals |Decline a request on a book  |
-| Trigger|Owner sees list of all requests on the book and clicks decline button on the request |
-| Exceptions | |
-| Rationale |Owner can decline a request |
-| Story Point |1 |
-| Risk Level |Low |
-
-## US 05.03.01
-
-| UseCaseName |AcceptedRequestNotification  |
-| --- | --- |
-| Participating Actors |Borrower |
-| Goals |Borrower is notified of an accepted request  |
-| Trigger|Screen notification |
-| Exceptions | |
-| Rationale |Borrower can immediately find out when their request has been accepted and doesn't have to keep checking app. |
-| Story Point |1 |
-| Risk Level |Medium |
-
-## US 05.04.01
-
-| UseCaseName |ViewAcceptedBooks  |
-| --- | --- |
-| Participating Actors |Borrower |
-| Goals |View the list of books requested that are accepted, each book with its description, and owner username  |
-| Trigger|On the home screen, click the requested tab then on filter click 'accepted'. |
-| Exceptions | |
-| Rationale |Borrower has quick access to see all books they want that have been accepted. |
-| Story Point |2 |
-| Risk Level |Low |
-
 ## Location
 ## US 09.01.01
+As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
 
 | UseCaseName | GiveGeolocation |
 | --- | --- |
@@ -349,6 +388,7 @@ As an owner or borrower, I want to view any attached photograph for a book.
 | Risk Level |3|
 
 ## US 09.02.01
+As a borrower, I want to view the geo location of where to receive a book I will be borrowing.
 
 | UseCaseName | ViewGeolocation |
 | --- | --- |
