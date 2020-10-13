@@ -275,7 +275,7 @@ As an owner, I want to hand over a book by scanning the book ISBN code and denot
 | --- | --- |
 | Participating Actors | Owner |
 | Goals | The owner can hand over a book to be borrowed and mark it down as borrowed |
-| Trigger| The owner clicks on accept request and that opens a camera which then the user uses to scan the book which automatically gets marked as borrowed(status) on successful scan --> _**Tell the team about this design idea**_|
+| Trigger| The owner clicks on accept request and that opens a camera which then the user uses to scan the book which automatically gets marked as borrowed(status) on successful scan |
 | Exceptions | 1. Invalid scan, try again |
 | Rationale | Owners wants to hand over a book in a easy and convenient way |
 | Story Point | 3 |
@@ -288,7 +288,7 @@ As a borrower, I want to receive an accepted book by scanning the book ISBN code
 | --- | --- |
 | Participating Actors | Borrower |
 | Goals | The borrower confirms that he/she has successfully borrowed the book |
-| Trigger| On an accepted book request, the borrower will click confirmation button that will generate a camera which then the borrower can use to scan and confirm it as borrowed --> _**Tell the team about this design idea**_|
+| Trigger| On an accepted book request, the borrower will click confirmation button that will generate a camera which then the borrower can use to scan and confirm it as borrowed |
 | Exceptions | 1. Invalid scan, try again |
 | Rationale | Borrower wants a convenient way to make a confirmation upon receiving the book |
 | Story Point | 3 |
