@@ -381,7 +381,7 @@ As an owner, I want to specify a geo location on a map of where to receive a boo
 | --- | --- |
 | Participating Actors |Owner |
 | Goals |Specify a geo location on a map of where to receive a book when accepted a request on a book |
-| Trigger| |
+| Trigger|Click on confirm button when choosing location. |
 | Exceptions | |
 | Rationale |Owner can quickly send the specific location of where to pick up book |
 | Story Point |2 |
@@ -394,7 +394,7 @@ As a borrower, I want to view the geo location of where to receive a book I will
 | --- | --- |
 | Participating Actors |Borrower |
 | Goals |View the geo location of where to receive a book |
-| Trigger| |
+| Trigger|View message from owner. |
 | Exceptions | |
 | Rationale |Borrower can quickly view where the pickup location is and see how far to go. |
 | Story Point |2 |
