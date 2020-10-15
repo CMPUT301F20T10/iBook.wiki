@@ -348,6 +348,8 @@ As an owner, I want to optionally attach a photograph to a book of mine.
 | Exceptions | 1. Too large size picture or improper format |
 | Rationale | Owner might want to add a picture of its book |
 | Story Point | 2 |
+| Risk Level |Low|
+
 
 ## US 08.02.01
 As an owner, I want to delete any attached photograph for a book of mine.
@@ -360,6 +362,8 @@ As an owner, I want to delete any attached photograph for a book of mine.
 | Exceptions |  |
 | Rationale | Owner might want to delete a picture of its book |
 | Story Point | 1 |
+| Risk Level |Low|
+
 
 ## US 08.03.01
 As an owner or borrower, I want to view any attached photograph for a book.
@@ -372,7 +376,7 @@ As an owner or borrower, I want to view any attached photograph for a book.
 | Exceptions |  |
 | Rationale | User might want to view the picture of the book |
 | Story Point | 1 |
-
+| Risk Level |Low|
 ## Location
 ## US 09.01.01
 As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
@@ -385,7 +389,7 @@ As an owner, I want to specify a geo location on a map of where to receive a boo
 | Exceptions | |
 | Rationale |Owner can quickly send the specific location of where to pick up book |
 | Story Point |2 |
-| Risk Level |3|
+| Risk Level |High|
 
 ## US 09.02.01
 As a borrower, I want to view the geo location of where to receive a book I will be borrowing.
@@ -398,4 +402,4 @@ As a borrower, I want to view the geo location of where to receive a book I will
 | Exceptions | |
 | Rationale |Borrower can quickly view where the pickup location is and see how far to go. |
 | Story Point |2 |
-| Risk Level |3 |
+| Risk Level |High |
