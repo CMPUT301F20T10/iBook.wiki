@@ -15,6 +15,8 @@ As an owner, I want to add a book in my books, each denoted with a clear, suitab
 | Story Point | 2 |
 | Risk Level | Low |
 
+**Status:** Done
+
 ## US 01.02.01
 As an owner, I want the book description by scanning it off the book (at least the ISBN).
 
