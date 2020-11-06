@@ -466,4 +466,4 @@ As a borrower, I want to view the geo location of where to receive a book I will
 | Story Point |2 |
 | Risk Level |High |
 
-**Status:** Work-in-progress
+**Status:** Done (Can be seen when the user requesting/borrowing functionalities are implemented)
