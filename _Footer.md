@@ -471,8 +471,7 @@ As a borrower, I want to view the geo location of where to receive a book I will
 **Status:** Done (Can be seen when the user requesting/borrowing functionalities are implemented)
 
 # Sprints 
-The following images are for our sprints. 
-A little info to follow better: <br /> <br />  **work in progress** -> under this label are the things we have decided to do for the current sprint and we have a person assigned for each task. 
+The following images are for our sprints. <br />A little info to follow better: <br /> <br />  **work in progress** -> under this label are the things we have decided to do for the current sprint and we have a person assigned for each task. 
 
 
 Person abbreviation in Trello: <br /> **SK** - Saadman Islam Khan (saadmani) <br /> **SD** - Smriti Dhiman (sdhiman)<br />  **IZ** - Ivan Zhang (yzhang24) <br /> **DS** - Daniel Sunderman (dsunderm) <br /> **ZT** - Zijie Tan (ztan4)<br />  **YC** - Yuxi Chen (yuxi11)
