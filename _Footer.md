@@ -472,4 +472,4 @@ As a borrower, I want to view the geo location of where to receive a book I will
 
 #Sprints
 
-![Sprint #1](https://drive.google.com/drive/u/0/folders/1eZeZxxFUrirBOYvlQ8zlA7TnQ-HgjHlL)
+[[/images/sprint#1|ALT TEXT]]
