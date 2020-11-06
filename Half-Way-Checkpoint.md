@@ -3,7 +3,7 @@
 
 ### We have also generated [Javadocs](https://github.com/CMPUT301F20T10/iBook/tree/main/docs) to give information about our classes. It is in the docs folder and uses github-pages. The site can be accessed [here](https://cmput301f20t10.github.io/iBook/).
 
-### The story board has been updated with a status done or work in progress at the bottom of each storie. [See below](https://github.com/CMPUT301F20T10/iBook/wiki/Half-Way-Checkpoint#product-backlog).
+### The story board has been updated with a status done or work in progress at the bottom of each story. [See below](https://github.com/CMPUT301F20T10/iBook/wiki/Half-Way-Checkpoint#product-backlog).
 
 ### Also note that we have added screenshot of our weekly sprints at the bottom of the page. [See below stories](https://github.com/CMPUT301F20T10/iBook/wiki/Half-Way-Checkpoint#sprints).
 
