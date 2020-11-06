@@ -472,4 +472,4 @@ As a borrower, I want to view the geo location of where to receive a book I will
 
 #Sprints
 
-[[/images/sprint#1.png|text]]
+![Sprint #1](https://github.com/CMPUT301F20T10/iBook/blob/main/sprintImages/sprint%231.png)
