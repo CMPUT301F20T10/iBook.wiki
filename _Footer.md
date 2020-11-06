@@ -102,6 +102,7 @@ As an owner, I want to delete a book in my books.
 | Rationale | Owners wants to be able to delete books in his/her book list |
 | Story Point | 1 |
 | Risk Level | low |
+
 **Status:** Done
 
 ## User Profile
