@@ -1,5 +1,5 @@
 ### As per the requirements for the half-way checkpoint, our team has made a great deal of progress on the ibook app.
-### The code can be found at the root of the [iBook directory](https://github.com/CMPUT301F20T10/iBook).
+### The code can be found at the root of the [iBook repository](https://github.com/CMPUT301F20T10/iBook).
 
 ### The story board has been updated with a status completed at the bottom of each completed stories table. [See below](https://github.com/CMPUT301F20T10/iBook/wiki/Half-Way-Checkpoint#product-backlog)
 
