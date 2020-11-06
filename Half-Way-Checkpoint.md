@@ -1,9 +1,9 @@
 ### As per the requirements for the half-way checkpoint, our team has made a great deal of progress on the ibook app.
 ### The code can be found at the root of the [iBook repository](https://github.com/CMPUT301F20T10/iBook).
 
-### The story board has been updated with a status done at the bottom of each completed stories. [See below.](https://github.com/CMPUT301F20T10/iBook/wiki/Half-Way-Checkpoint#product-backlog)
+### The story board has been updated with a status done at the bottom of each completed stories. [See below](https://github.com/CMPUT301F20T10/iBook/wiki/Half-Way-Checkpoint#product-backlog).
 
-### Also note that we have added screenshot of our weekly sprints at the bottom of the page. [See below stories.](https://github.com/CMPUT301F20T10/iBook/wiki/Half-Way-Checkpoint#sprints)
+### Also note that we have added screenshot of our weekly sprints at the bottom of the page. [See below stories](https://github.com/CMPUT301F20T10/iBook/wiki/Half-Way-Checkpoint#sprints).
 
 ### The [Mockup](https://github.com/CMPUT301F20T10/iBook/blob/main/doc/Mockups.png) has been updated to reflect our app and can be seen here:
 ### ![Updated Mockup](https://github.com/CMPUT301F20T10/iBook/blob/main/doc/Mockups.png)
