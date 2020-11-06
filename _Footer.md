@@ -472,4 +472,4 @@ As a borrower, I want to view the geo location of where to receive a book I will
 
 #Sprints
 
-[[/images/sprint#1|ALT TEXT]]
+[[/images/sprint#1.png|text]]
