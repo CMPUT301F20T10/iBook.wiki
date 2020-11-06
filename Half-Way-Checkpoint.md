@@ -1,7 +1,7 @@
 ### As per the requirements for the half-way checkpoint, our team has made a great deal of progress on the ibook app.
 ### The code can be found at the root of the [iBook repository](https://github.com/CMPUT301F20T10/iBook).
 
-### We have also generated [Javadocs](https://cmput301f20t10.github.io/iBook/) to give information about our classes. It is in the docs folder and uses github-pages. The site can be accessed [here](https://cmput301f20t10.github.io/iBook/).
+### We have also generated [Javadocs](https://github.com/CMPUT301F20T10/iBook/tree/main/docs) to give information about our classes. It is in the docs folder and uses github-pages. The site can be accessed [here](https://cmput301f20t10.github.io/iBook/).
 
 ### The story board has been updated with a status done at the bottom of each completed stories. [See below](https://github.com/CMPUT301F20T10/iBook/wiki/Half-Way-Checkpoint#product-backlog).
 
