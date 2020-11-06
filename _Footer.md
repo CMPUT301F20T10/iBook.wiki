@@ -45,6 +45,8 @@ As an owner or borrower, I want a book to have a status to be one of: available,
 | Story Point | 2 |
 | Risk Level | Medium |
 
+**Status:** Done
+
 ## US 01.04.01
 As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.
 
@@ -195,6 +197,7 @@ As a borrower, I want to request a book that is not currently accepted or borrow
 | Rationale |Owner wants to be able to request an available book |
 | Story Point |2 |
 | Risk Level |Low |
+
 **Status:** Work-In-Progress
 
 ## US 04.02.01
