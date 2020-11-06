@@ -441,6 +441,8 @@ As an owner or borrower, I want to view any attached photograph for a book.
 ## US 09.01.01
 As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
 
+**Status:** Work-in-progress
+
 | UseCaseName | GiveGeolocation |
 | --- | --- |
 | Participating Actors |Owner |
