@@ -506,7 +506,7 @@ Person abbreviation in Trello: <br /> **SK** - Saadman Islam Khan (saadmani) <br
 ![Sprint #7](https://github.com/CMPUT301F20T10/iBook/blob/main/sprintImages/sprint%234AfterHalfWay%20(2).png)
 
 ## Sprint #8a
-![Sprint #8a](https://github.com/CMPUT301F20T10/iBook/blob/main/sprintImages/Sprint5(After%20haflway).png)
+![Sprint #8](https://github.com/CMPUT301F20T10/iBook/blob/main/sprintImages/sprint5b%20after%20halfway.png)
 
 ## Sprint #8b
 ![Sprint #8b](https://github.com/CMPUT301F20T10/iBook/blob/main/sprintImages/sprint5b%20after%20halfway.png)
