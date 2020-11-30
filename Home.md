@@ -16,7 +16,7 @@
 
 ## The mockups and UML have been updated to reflect the final app. You can see them here or in the doc folder. Specifically see [Mockup part 1](https://github.com/CMPUT301F20T10/iBook/blob/main/doc/Login%2C%20Search%20and%20Me.png), [Mockup Part 2](https://github.com/CMPUT301F20T10/iBook/blob/main/doc/Request%2C%20Accept%2C%20borrow%20and%20Return.png), [UML Final](https://github.com/CMPUT301F20T10/iBook/blob/main/doc/UML_Final.png).
 
-### Also for some certain android phones, we have encountered small unknown bugs which may hinder the experience. See the [Readme](https://github.com/CMPUT301F20T10/iBook#ibook) for more details.
+## Also for some certain android phones, we have encountered small unknown bugs which may hinder the experience. See the [Readme](https://github.com/CMPUT301F20T10/iBook#ibook) for more details.
 
 ***
 
