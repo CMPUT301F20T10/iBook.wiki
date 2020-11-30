@@ -2,7 +2,7 @@
 
 ## Our team has created a beautiful book sharing app where you and your friends can share and read books from anyone else. <br>
 
-## Watch our **Demonstration Video** to learn more: [DEMO](https://drive.google.com/file/d/1BAnhIuPn1leXR7QlrS5Jp3S9A_H2RT0D/view?usp=sharing)
+## Watch our **Demonstration Video** to learn more: [DEMO](https://drive.google.com/file/d/1UCBd1DxWGRAjTBwWoW2HuCKkCDsAQH3J/view?usp=sharing)
 
 ## For our code base please [clone the repo](https://github.com/CMPUT301F20T10/iBook.git) and notice the code is in the root of the directory so to run in android simply open the project from the iBook folder and build and run the app.
 
