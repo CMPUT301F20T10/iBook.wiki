@@ -15,10 +15,21 @@
 ## We have also written a series of test to ensure our code functions properly. You can see and run the test in the android development software or check out the code. See [Intent Tests](https://github.com/CMPUT301F20T10/iBook/tree/main/app/src/androidTest/java/com/example/ibook), and [Unit Tests](https://github.com/CMPUT301F20T10/iBook/tree/main/app/src/test/java/com/example/ibook).
 
 ## The mockups and UML have been updated to reflect the final app. You can see them here or in the doc folder. Specifically see [Mockup part 1](https://github.com/CMPUT301F20T10/iBook/blob/main/doc/Login%2C%20Search%20and%20Me.png), [Mockup Part 2](https://github.com/CMPUT301F20T10/iBook/blob/main/doc/Request%2C%20Accept%2C%20borrow%20and%20Return.png), [UML Final](https://github.com/CMPUT301F20T10/iBook/blob/main/doc/UML_Final.png).
-![Login, Search and User Mockup](https://github.com/CMPUT301F20T10/iBook/blob/main/doc/Login%2C%20Search%20and%20Me.png)
-![Request, Accept, Borrow and Return Mockup](https://github.com/CMPUT301F20T10/iBook/blob/main/doc/Request%2C%20Accept%2C%20borrow%20and%20Return.png)
-![Final UML](https://github.com/CMPUT301F20T10/iBook/blob/main/doc/UML_Final.png)
 
 ### Also for some certain android phones, we have encountered small unknown bugs which may hinder the experience. See the [Readme](https://github.com/CMPUT301F20T10/iBook#ibook) for more details.
+
+***
+
+![Login, Search and User Mockup](https://github.com/CMPUT301F20T10/iBook/blob/main/doc/Login%2C%20Search%20and%20Me.png)
+
+***
+
+![Request, Accept, Borrow and Return Mockup](https://github.com/CMPUT301F20T10/iBook/blob/main/doc/Request%2C%20Accept%2C%20borrow%20and%20Return.png)
+
+***
+
+![Final UML](https://github.com/CMPUT301F20T10/iBook/blob/main/doc/UML_Final.png)
+
+***
 
 ### See the [Half-Way Checkpoint](https://github.com/CMPUT301F20T10/iBook/wiki/Half-Way-Checkpoint) page for details on our submission.
