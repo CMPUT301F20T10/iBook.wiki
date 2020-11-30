@@ -32,4 +32,4 @@
 
 ***
 
-### See the [Half-Way Checkpoint](https://github.com/CMPUT301F20T10/iBook/wiki/Half-Way-Checkpoint) page for details on our submission.
+### See the [Half-Way Checkpoint](https://github.com/CMPUT301F20T10/iBook/wiki/Half-Way-Checkpoint) page for details on our previous submission.
