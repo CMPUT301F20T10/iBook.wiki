@@ -75,7 +75,7 @@ As an owner, I want to view a list of all my books, filtered by status.
 | Story Point | 1 |
 | Risk Level | low |
 
-**Status:** Work-in-Progress
+**Status:** Done
 
 ## US 01.06.01
 As an owner, I want to view and edit a book description in my books.
@@ -151,7 +151,7 @@ As an owner or borrower, I want to retrieve and show the profile of a presented 
 | Story Point |1 |
 | Risk Level |Low |
 
-**Status:** Half-Done(it displays all the books the user has listed, later we will have a clickable username to go to the profile)
+**Status:** Done
 
 ## Searching
 ## US 03.01.01
@@ -167,7 +167,7 @@ As a borrower, I want to specify a keyword, and search for all books that are no
 | Story Point |1 |
 | Risk Level |Low |
 
-**Status:** Done ( now displays all book with matching word, but will filter out to show available books only when we setup the user borrowing in app)
+**Status:** Done 
 
 ## US 03.02.01
 As a borrower, I want search results to show each book with its description, owner username, and status.
@@ -198,7 +198,7 @@ As a borrower, I want to request a book that is not currently accepted or borrow
 | Story Point |2 |
 | Risk Level |Low |
 
-**Status:** Work-In-Progress
+**Status:** Done
 
 ## US 04.02.01
 As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status.
@@ -213,7 +213,7 @@ As a borrower, I want to view a list of books I have requested, each book with i
 | Story Point |2 |
 | Risk Level |Low |
 
-**Status:** Work-In-Progress
+**Status:** Done
 
 ## US 04.03.01
 As an owner, I want to be notified of a request.
@@ -228,7 +228,7 @@ As an owner, I want to be notified of a request.
 | Story Point |1 |
 | Risk Level |Low |
 
-**Status:** Work-in-Progress
+**Status:** Done
 
 ## US 04.04.01
 As an owner, I want to view all the requests on one of my books.
@@ -243,7 +243,7 @@ As an owner, I want to view all the requests on one of my books.
 | Story Point |2 |
 | Risk Level |Low |
 
-**Status:** Work-in-progress
+**Status:** Done
 
 ## Accepting
 ## US 05.01.01
@@ -259,8 +259,7 @@ As an owner, I want to accept a request on one of my books. (Any other requests 
 | Story Point |1 |
 | Risk Level |Low |
 
-**Status:** Work-in-progress
-
+**Status:** Done
 
 ## US 05.02.01
 As an owner, I want to decline a request on one of my books.
@@ -275,8 +274,7 @@ As an owner, I want to decline a request on one of my books.
 | Story Point |1 |
 | Risk Level |Low |
 
-**Status:** Work-in-progress
-
+**Status:** Done
 
 ## US 05.03.01
 As a borrower, I want to be notified of an accepted request.
@@ -291,7 +289,7 @@ As a borrower, I want to be notified of an accepted request.
 | Story Point |1 |
 | Risk Level |Medium |
 
-**Status:** Work-in-progress
+**Status:** Done
 
 
 ## US 05.04.01
@@ -307,7 +305,7 @@ As a borrower, I want to view a list of books I have requested that are accepted
 | Story Point |2 |
 | Risk Level |Low |
 
-**Status:** Work-in-progress
+**Status:** Done
 
 
 ## Borrowing
@@ -325,7 +323,7 @@ As an owner, I want to hand over a book by scanning the book ISBN code and denot
 | Story Point | 3 |
 | Risk Level | High |
 
-**Status:** Work-in-progress
+**Status:** Done
 
 
 ## US 06.02.01
@@ -341,8 +339,7 @@ As a borrower, I want to receive an accepted book by scanning the book ISBN code
 | Story Point | 3 |
 | Risk Level | High |
 
-**Status:** Work-in-progress
-
+**Status:** Done
 
 ## US 06.03.01
 As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. 
@@ -357,7 +354,7 @@ As a borrower, I want to view a list of books I am borrowing, each book with its
 | Story Point | 2 |
 | Risk Level | low |
 
-**Status:** Work-in-progress
+**Status:** Done
 
 
 ## Returning
@@ -375,7 +372,7 @@ As a borrower, I want to hand over a book I borrowed by scanning the book ISBN c
 | Story Point | 3 |
 | Risk Level | High |
 
-**Status:** Work-in-progress
+**Status:** Done
 
 
 ## US 07.02.01
@@ -391,7 +388,7 @@ As an owner, I want to receive a returned book by scanning the book ISBN code to
 | Story Point | 3 |
 | Risk Level | High |
 
-**Status:** Work-in-progress
+**Status:** Done
 
 ## Photographs
 
@@ -441,7 +438,7 @@ As an owner or borrower, I want to view any attached photograph for a book.
 ## US 09.01.01
 As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
 
-**Status:** Work-in-progress
+**Status:** Done
 
 | UseCaseName | GiveGeolocation |
 | --- | --- |
@@ -453,7 +450,7 @@ As an owner, I want to specify a geo location on a map of where to receive a boo
 | Story Point |2 |
 | Risk Level |High|
 
-**Status:** Done ( tested on another app and works, since we don't have user requesting functionalities setup yet)
+**Status:** Done 
 
 ## US 09.02.01
 As a borrower, I want to view the geo location of where to receive a book I will be borrowing.
@@ -468,9 +465,9 @@ As a borrower, I want to view the geo location of where to receive a book I will
 | Story Point |2 |
 | Risk Level |High |
 
-**Status:** Done (Can be seen when the user requesting/borrowing functionalities are implemented)
+**Status:** Done 
 
-# Sprints 
+# Sprints (Uptil HalfWayCheckPoint)
 The following images are for our sprints. <br />**A little info to follow better:** <br /> <br />  **work in progress** -> under this label are the things we have decided to do for the current sprint and we have a person assigned for each task. 
 
 
@@ -492,3 +489,6 @@ Person abbreviation in Trello: <br /> **SK** - Saadman Islam Khan (saadmani) <br
 ### Sprint #3 - Continued
 
 ![Sprint #3b]( https://github.com/CMPUT301F20T10/iBook/blob/main/sprintImages/sprint%233(b).png)
+
+#Sprints (After Halfway CheckPoint)
+
