@@ -19,4 +19,6 @@
 ![Request, Accept, Borrow and Return Mockup](https://github.com/CMPUT301F20T10/iBook/blob/main/doc/Request%2C%20Accept%2C%20borrow%20and%20Return.png)
 ![Final UML](https://github.com/CMPUT301F20T10/iBook/blob/main/doc/UML_Final.png)
 
+### Also for some certain android phones, we have encountered small unknown bugs which may hinder the experience. See the [Readme](https://github.com/CMPUT301F20T10/iBook#ibook) for more details.
+
 ### See the [Half-Way Checkpoint](https://github.com/CMPUT301F20T10/iBook/wiki/Half-Way-Checkpoint) page for details on our submission.
