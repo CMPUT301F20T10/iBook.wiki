@@ -490,5 +490,8 @@ Person abbreviation in Trello: <br /> **SK** - Saadman Islam Khan (saadmani) <br
 
 ![Sprint #3b]( https://github.com/CMPUT301F20T10/iBook/blob/main/sprintImages/sprint%233(b).png)
 
-#Sprints (After Halfway CheckPoint)
+# Sprints (After Halfway CheckPoint)
+
+![Sprint #4]( https://github.com/CMPUT301F20T10/iBook/blob/main/sprintImages/Sprint%231(after%20halfway).png)
+
 
